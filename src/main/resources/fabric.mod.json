@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fp1uav",
+  "version": "${version}",
+  "name": "FP-1 UAV",
+  "description": "Hyper-realistic strike UAV mod for Fabric 1.21.1",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.fp1uav.Fp1UavMod"],
+    "client": ["com.fp1uav.Fp1UavClient"]
+  },
+  "mixins": ["fp1uav.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
